@@ -611,7 +611,8 @@ func (r *Router202511) initializeMCPServerSession(ctx context.Context, mcpReq *M
 				k == RoutingKey ||
 				k == MCPAuthorizedHeader ||
 				k == MCPVirtualServerHeader ||
-				k == "accept" {
+				k == "accept" ||
+				k == "accept-encoding"{
 				continue
 			}
 			passThroughHeaders[key] = val
